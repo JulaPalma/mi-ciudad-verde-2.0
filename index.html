@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Mi Ciudad Verde</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@48,700,0,0" />
+
+  <link rel="stylesheet" href="./src/styles/design-system.css">
+</head>
+
+<body>
+
+  <div id="app-container">
+    <div id="view-container">
+      <!-- Vistas renderizadas por JS -->
+    </div>
+
+    <!-- Bottom Navigation Bar -->
+    <nav id="bottom-nav" class="bottom-nav">
+      <div class="nav-item active" data-tab="home">
+        <span class="material-symbols-rounded">home</span>
+        <span>Inicio</span>
+      </div>
+      <div class="nav-item" data-tab="games">
+        <span class="material-symbols-rounded">sports_esports</span>
+        <span>Juegos</span>
+      </div>
+      <div class="nav-item" data-tab="profile">
+        <span class="material-symbols-rounded">person</span>
+        <span>Perfil</span>
+      </div>
+      <div class="nav-item" data-tab="rewards">
+        <span class="material-symbols-rounded">emoji_events</span>
+        <span>Recompensas</span>
+      </div>
+    </nav>
+
+    <div id="overlay-container"></div>
+  </div>
+
+  <script src="./src/js/quizData.js"></script>
+  <script src="./src/js/lumi.js"></script>
+  <script src="./src/js/quizEngine.js"></script>
+  <script src="./src/js/views/RewardsView.js"></script>
+  <script src="./src/js/bundle.js"></script>
+</body>
+
+</html>
